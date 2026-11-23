@@ -1,4 +1,4 @@
-# [Custom Banners](https://github.com/Slarof/DP.Custom_Banners/wiki)
+# [Custom Banners](https://github.com/Vova-Erofeev/DP.Custom_Banners/wiki)
 - Добавляет шаблоны для баннеров в ткацкий станок
 - Добавляет возможность надевать баннеры на голову
 - Увеличивает стак баннеров с 16 до 64 шт.
